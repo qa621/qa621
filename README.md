@@ -10,7 +10,7 @@
   <samp>
     <a href="https://qa621.github.io>Blog</a> ·
     <a href="https://leetcode.cn/u/stupefied-nobelwlw/">Leetcode</a> ·
-    <a href="https://blog.csdn.net/2601_97249039?spm=1010.2135.3001.5421">Views 1500K+</a>
+    <a href="https://blog.csdn.net/2601_97249039?spm=1010.2135.3001.5421">Views 1000+</a>
   </samp>
 </p>
 
